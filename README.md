@@ -1,5 +1,7 @@
 # Process Street MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-process-street-process-street-mcp-b4143a04/badge.svg)](https://www.tensorblock.co/mcp/servers/github-process-street-process-street-mcp-b4143a04)
+
 Process Street's hosted Model Context Protocol server connects compatible AI clients to Process Street workflows, workflow runs, tasks, users, data sets, and operational records.
 
 This repository contains the public discovery metadata for the hosted server. It does not contain the server implementation.
