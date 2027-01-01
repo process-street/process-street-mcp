@@ -16,6 +16,21 @@ The server uses Streamable HTTP. Compatible clients can use the interactive auth
 
 See the [Process Street MCP Server guide](https://www.process.st/help/docs/mcp-server/) for setup instructions for supported clients.
 
+### Agent Foundation (a13n)
+
+Process Street is listed as a built-in remote MCP preset in [Agent Foundation (a13n)](https://a13n.dev/integrations/#process-street). Harness UI YAML configuration:
+
+```yaml
+schema_version: "2"
+kind: mcp_server
+id: mcp-process-street
+name: Process Street
+transport:
+  url: https://mcp.process.st
+  oauth:
+    registration: dcr
+```
+
 ## Cursor plugin
 
 This repository is also a [Cursor plugin](https://cursor.com/docs/plugins) for the Cursor Marketplace:
